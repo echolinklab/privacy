@@ -16,8 +16,8 @@ One directory per app, named with the app slug used on
     <app-slug>/terms[-<loc>].html          terms of use page
     tools/gen_pages.py                     generator: edit copy, re-run, commit
 
-Supported locales (11): `en` `zh-Hans` `zh-Hant` `de` `fr` `ja` `ko` `ar` `es`
-`pt` `th`. Arabic pages use `dir="rtl"`.
+Supported locales (13): `en` `zh-Hans` `zh-Hant` `de` `fr` `ja` `ko` `ar` `es`
+`pt` `th` `vi` `ms`. Arabic pages use `dir="rtl"`.
 
 ## Apps
 

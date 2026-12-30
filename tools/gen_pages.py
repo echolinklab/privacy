@@ -36,6 +36,8 @@ LOCALES = {
     "es": ("es", "ltr", "Español"),
     "pt": ("pt", "ltr", "Português"),
     "th": ("th", "ltr", "ไทย"),
+    "vi": ("vi", "ltr", "Tiếng Việt"),
+    "ms": ("ms", "ltr", "Melayu"),
 }
 
 DOCS = ["privacy-policy", "support", "terms"]
@@ -544,6 +546,86 @@ CONTENT["privacy-policy"]["th"] = {
     "foot": {"privacy": "นโยบายความเป็นส่วนตัว", "support": "การสนับสนุน", "terms": "ข้อกำหนดการใช้งาน", "home": "EchoLinkLab"},
 }
 
+CONTENT["privacy-policy"]["vi"] = {
+    "title": "DualView Camera — Chính sách quyền riêng tư",
+    "h1": "DualView Camera — Chính sách quyền riêng tư",
+    "meta": "Ngày có hiệu lực: 28 tháng 12, 2026 · DualView Camera bởi EchoLinkLab",
+    "sections": [
+        ("Chúng tôi không thu thập dữ liệu cá nhân", [
+            "DualView Camera không có máy chủ riêng và không có hệ thống tài khoản. Ứng dụng không thu thập, lưu trữ hay truyền đi dữ liệu phân tích, báo cáo sự cố, định danh quảng cáo hoặc thiết bị, cũng như nhật ký sử dụng. Bản ghi hình, ảnh chụp và cài đặt của bạn chỉ nằm trên thiết bị của bạn và chúng tôi không thể xem được.",
+        ]),
+        ("Nơi ứng dụng kết nối mạng", [
+            "Ứng dụng hoạt động ngoại tuyến. Hoạt động mạng duy nhất là StoreKit của Apple: tải giá mở khóa Pro mua một lần, hoàn tất thanh toán và khôi phục giao dịch mua trước đó. Lưu lượng này diễn ra giữa thiết bị của bạn và máy chủ của Apple theo Chính sách quyền riêng tư của Apple — chúng tôi không bao giờ nhận thông tin thanh toán hay Apple ID của bạn.",
+            "Lần đầu ứng dụng tải giá, iOS có thể hỏi liệu DualView Camera có được phép sử dụng dữ liệu không dây hay không. Từ chối chỉ khiến giá không hiển thị; việc quay hình vẫn hoạt động bình thường.",
+        ]),
+        ("Quyền truy cập và lý do yêu cầu", [
+            "- Máy ảnh — xem trước và quay cùng lúc từ camera trước và camera sau, và chụp ảnh bằng camera kép.",
+            "- Micrô — thu âm khi bạn quay hình.",
+            "- Thư viện ảnh (chỉ thêm) — lưu video và ảnh đã hoàn tất vào thư viện khi bạn yêu cầu. Ứng dụng không bao giờ đọc thư viện sẵn có của bạn.",
+            "- Nhận dạng giọng nói — chuyển giọng nói thành phụ đề sau khi quay.",
+            "Mỗi quyền chỉ được yêu cầu khi bạn lần đầu dùng tính năng cần quyền đó, và bạn có thể thu hồi bất kỳ quyền nào bất cứ lúc nào trong ứng dụng Cài đặt của iOS.",
+        ]),
+        ("Mọi xử lý đều thực hiện trên thiết bị", [
+            "Làm mịn và làm đẹp da, chỉnh sửa cục bộ, tách chân dung và hậu cảnh ảo, phong cách bộ lọc, phụ đề và hình mờ đều được tính toán cục bộ bằng các framework trên thiết bị của Apple (AVFoundation, Core Image, Vision, Speech). Khung hình video, âm thanh và phụ đề không bao giờ được tải lên, và mô hình nhận dạng giọng nói chạy ngoại tuyến.",
+        ]),
+        ("Lưu trữ, xóa và quyền của bạn", [
+            "Bản ghi được ghi vào bộ nhớ cục bộ của ứng dụng và, khi bạn chọn lưu, vào thư viện ảnh của bạn. Bạn kiểm soát hoàn toàn nội dung đó: xóa trong ứng dụng Ảnh, trong thư viện của ứng dụng, hoặc bằng cách gỡ cài đặt DualView Camera.",
+            "Vì không thu thập dữ liệu, chúng tôi không giữ dữ liệu cá nhân nào của bạn để xuất, chỉnh sửa hay xóa — gỡ ứng dụng là xóa bản sao cuối cùng.",
+        ]),
+        ("Bên thứ ba", [
+            "Không tích hợp SDK quảng cáo, phân tích hay theo dõi, và không bán, cho thuê hay chia sẻ dữ liệu. Dịch vụ bên ngoài duy nhất liên quan là App Store của Apple, nơi xử lý mua và khôi phục theo điều khoản riêng của Apple.",
+        ]),
+        ("Trẻ em", [
+            "DualView Camera không hướng đến trẻ em dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin của trẻ em. Vì ứng dụng không thu thập gì, không bản ghi cá nhân nào được tạo ra khi trẻ vị thành niên sử dụng.",
+        ]),
+        ("Thay đổi chính sách và liên hệ", [
+            "Chúng tôi có thể cập nhật chính sách này khi ứng dụng thay đổi. Ngày có hiệu lực ở đầu trang được điều chỉnh và các thay đổi quan trọng cũng được thông báo trong ứng dụng.",
+            "Mọi thắc mắc về chính sách này hoặc về dữ liệu trong bản ghi bạn đã quay, vui lòng liên hệ <a href=\"mailto:{email}\">{email}</a>.",
+        ]),
+    ],
+    "foot": {"privacy": "Chính sách quyền riêng tư", "support": "Hỗ trợ", "terms": "Điều khoản sử dụng", "home": "EchoLinkLab"},
+}
+
+CONTENT["privacy-policy"]["ms"] = {
+    "title": "DualView Camera — Dasar Privasi",
+    "h1": "DualView Camera — Dasar Privasi",
+    "meta": "Berkuat kuasa: 28 Disember 2026 · DualView Camera oleh EchoLinkLab",
+    "sections": [
+        ("Kami tidak mengumpul data peribadi", [
+            "DualView Camera tidak mempunyai pelayan backend dan tiada akaun pengguna. Aplikasi ini tidak mengumpul, menyimpan atau menghantar analitik, laporan ranap, pengecam iklan atau peranti, atau log penggunaan. Rakaman, foto dan tetapan anda berada di peranti anda sahaja dan kami tidak dapat melihatnya.",
+        ]),
+        ("Tempat aplikasi bersambung ke rangkaian", [
+            "Aplikasi berfungsi di luar talian. Satu-satunya aktiviti rangkaian ialah StoreKit Apple: memuatkan harga buka kunci Pro sekali beli, menyelesaikan pembelian, dan memulihkan pembelian terdahulu. Trafik itu berlaku antara peranti anda dan pelayan Apple di bawah Dasar Privasi Apple — kami tidak pernah menerima butiran pembayaran atau Apple ID anda.",
+            "Kali pertama aplikasi memuatkan harga, iOS mungkin bertanya sama ada DualView Camera boleh menggunakan data wayarles. Menolaknya hanya menyembunyikan harga; rakaman terus berfungsi.",
+        ]),
+        ("Kebenaran dan sebab kami meminta", [
+            "- Kamera — untuk melihat pratonton dan merakam serentak daripada kamera hadapan dan belakang, dan mengambil gambar kamera dwi.",
+            "- Mikrofon — untuk merakam audio semasa anda merakam video.",
+            "- Pustaka Foto (tambah sahaja) — untuk menyimpan video dan foto yang telah siap apabila anda meminta. Aplikasi tidak pernah membaca pustaka sedia ada anda.",
+            "- Pengecaman Pertuturan — untuk menukar pertuturan kepada sari kata selepas merakam.",
+            "Setiap kebenaran diminta hanya apabila anda pertama kali menggunakan ciri yang memerlukannya, dan anda boleh membatalkannya pada bila-bila masa dalam aplikasi Tetapan iOS.",
+        ]),
+        ("Semua pemprosesan dilakukan pada peranti", [
+            "Kesan pemulusan kulit, sentuhan setempat, pengepisan potret dan latar belakang maya, gaya penapis, sari kata dan tera air semuanya dikira secara setempat dengan rangka kerja pada peranti Apple (AVFoundation, Core Image, Vision, Speech). Bingkai video, audio dan sari kata tidak pernah dimuat naik, dan model pengecaman pertuturan berjalan di luar talian.",
+        ]),
+        ("Penyimpanan, pemadaman dan hak anda", [
+            "Rakaman ditulis ke dalam bekas setempat aplikasi dan, apabila anda memilih untuk menyimpannya, ke pustaka foto anda. Anda mengawal kandungan itu sepenuhnya: padam dalam aplikasi Foto, dalam galeri aplikasi, atau dengan menyahpasang DualView Camera.",
+            "Oleh kerana tiada apa yang dikumpul, tiada data peribadi anda di pihak kami untuk dieksport, diperbetulkan atau dipadam — menyahpasang aplikasi membuang salinan terakhir.",
+        ]),
+        ("Pihak ketiga", [
+            "Tiada SDK iklan, analitik atau penjejakan disepadukan, dan tiada data dijual, disewa atau dikongsi. Satu-satunya perkhidmatan luar yang terlibat ialah App Store Apple, yang mengendalikan pembelian dan pemulihan mengikut termanya sendiri.",
+        ]),
+        ("Kanak-kanak", [
+            "DualView Camera tidak ditujukan kepada kanak-kanak bawah 13 tahun dan kami tidak sengaja mengumpul maklumat daripada kanak-kanak. Oleh kerana aplikasi tidak mengumpul apa-apa, tiada rekod peribadi dicipta apabila kanak-kanak menggunakannya.",
+        ]),
+        ("Perubahan pada dasar ini dan cara menghubungi kami", [
+            "Kami mungkin mengemas kini dasar ini apabila aplikasi berubah. Tarikh kuat kuasa di bahagian atas halaman disemak semula, dan perubahan material turut dipaparkan dalam aplikasi.",
+            "Soalan tentang dasar ini, atau tentang data dalam rakaman yang anda buat, boleh disampaikan kepada kami di <a href=\"mailto:{email}\">{email}</a>.",
+        ]),
+    ],
+    "foot": {"privacy": "Dasar Privasi", "support": "Sokongan", "terms": "Terma Penggunaan", "home": "EchoLinkLab"},
+}
+
 CONTENT["support"] = {}
 
 CONTENT["support"]["en"] = {
@@ -788,6 +870,50 @@ CONTENT["support"]["th"] = {
     "foot": {"privacy": "นโยบายความเป็นส่วนตัว", "support": "การสนับสนุน", "terms": "ข้อกำหนดการใช้งาน", "home": "EchoLinkLab"},
 }
 
+CONTENT["support"]["vi"] = {
+    "title": "DualView Camera — Hỗ trợ",
+    "h1": "DualView Camera — Hỗ trợ",
+    "meta": "EchoLinkLab · Hỗ trợ và phản hồi",
+    "sections": [
+        ("Liên hệ với chúng tôi", [
+            "Hãy viết thư đến <a href=\"mailto:{email}\">{email}</a>. Cho biết model iPhone, phiên bản iOS và phiên bản ứng dụng (Cài đặt → Giới thiệu) giúp chúng tôi tái hiện sự cố. Vì ứng dụng không thu thập dữ liệu, chúng tôi không thể xem bản ghi của bạn — hãy đính kèm ảnh chụp màn hình hoặc mô tả ngắn thay thế.",
+        ]),
+        ("Câu hỏi thường gặp", [
+            "- Video của tôi ở đâu? — Bản ghi được lưu vào thư viện trong ứng dụng và, khi bạn chọn, vào thư viện ảnh của bạn.",
+            "- Làm sao lấy lại Pro? — Mở màn hình thanh toán và chạm Khôi phục giao dịch mua. Giao dịch mua gắn với Apple ID của bạn, không gắn với bản cài ứng dụng này.",
+            "- Làm sao tắt làm đẹp? — Cài đặt → Làm đẹp: tắt tính năng làm mịn da; cường độ, kiểu bộ lọc, chỉnh sửa cục bộ và nền ảo là tính năng Pro.",
+            "- Ứng dụng có cần mạng không? — Chỉ cần mạng để tải giá, mua hoặc khôi phục Pro qua App Store. Quay, chỉnh sửa và phụ đề chạy trên thiết bị.",
+            "- Những iPhone nào được hỗ trợ? — Quay camera kép cần iPhone XS trở lên; các tính năng khác hoạt động trên các model cũ hơn.",
+        ]),
+        ("Trước khi báo lỗi", [
+            "Cài lại ứng dụng không xóa video đã lưu của bạn, nhưng sẽ xóa cài đặt trong ứng dụng. Hãy xuất những gì bạn muốn giữ lại trước, rồi gửi cho chúng tôi các chi tiết ở trên.",
+        ]),
+    ],
+    "foot": {"privacy": "Chính sách quyền riêng tư", "support": "Hỗ trợ", "terms": "Điều khoản sử dụng", "home": "EchoLinkLab"},
+}
+
+CONTENT["support"]["ms"] = {
+    "title": "DualView Camera — Sokongan",
+    "h1": "DualView Camera — Sokongan",
+    "meta": "EchoLinkLab · Sokongan dan maklum balas",
+    "sections": [
+        ("Hubungi kami", [
+            "Hantarkan e-mel kepada <a href=\"mailto:{email}\">{email}</a>. Menyertakan model iPhone, versi iOS dan versi aplikasi (Tetapan → Perihal) membantu kami menyelesaikan masalah. Oleh kerana aplikasi tidak mengumpul data, kami tidak dapat melihat rakaman anda — lampirkan tangkapan skrin atau penerangan ringkas sebagai gantinya.",
+        ]),
+        ("Soalan lazim", [
+            "- Di manakah video saya? — Rakaman disimpan dalam galeri aplikasi dan, apabila anda memilih, dalam pustaka foto anda.",
+            "- Bagaimana memulihkan Pro? — Buka skrin pembelian dan ketik Pulihkan Pembelian. Pembelian terikat pada Apple ID anda, bukan pada aplikasi ini.",
+            "- Bagaimana mematikan kecantikan? — Tetapan → Kecantikan: matikan pelicinan muka; keamatan, gaya penapis, sentuhan setempat dan latar maya ialah ciri Pro.",
+            "- Perlukah aplikasi ini internet? — Hanya untuk memuatkan harga, membeli atau memulihkan Pro melalui App Store. Merakam, menyunting dan sari kata berjalan pada peranti.",
+            "- iPhone mana yang disokong? — Rakaman kamera dwi memerlukan iPhone XS atau lebih baharu; ciri lain berfungsi pada model lama.",
+        ]),
+        ("Sebelum melaporkan masalah", [
+            "Memasang semula aplikasi tidak memadam video yang telah disimpan, tetapi memadam tetapan dalam aplikasi. Eksport apa sahaja yang ingin anda simpan terlebih dahulu, kemudian hantar butiran di atas kepada kami.",
+        ]),
+    ],
+    "foot": {"privacy": "Dasar Privasi", "support": "Sokongan", "terms": "Terma Penggunaan", "home": "EchoLinkLab"},
+}
+
 CONTENT["terms"] = {}
 
 CONTENT["terms"]["en"] = {
@@ -1023,6 +1149,48 @@ CONTENT["terms"]["th"] = {
 
 
 
+CONTENT["terms"]["vi"] = {
+    "title": "DualView Camera — Điều khoản sử dụng",
+    "h1": "DualView Camera — Điều khoản sử dụng",
+    "meta": "Ngày có hiệu lực: 28 tháng 12, 2026 · EchoLinkLab",
+    "sections": [
+        ("Giấy phép", [
+            "EchoLinkLab cấp cho bạn giấy phép sử dụng cá nhân, không độc quyền, không thể chuyển nhượng để dùng DualView Camera trên các thiết bị Apple mà bạn sở hữu hoặc kiểm soát, theo Điều khoản Dịch vụ App Store của Apple.",
+        ]),
+        ("Mua Pro", [
+            "Pro là gói mua một lần, không có đăng ký và không tự động gia hạn. Pro mở khóa cường độ làm đẹp, kiểu bộ lọc, chỉnh sửa cục bộ và nền ảo; bản miễn phí cũng được bỏ giới hạn độ dài video và gỡ hình mờ. Có hỗ trợ Chia sẻ gia đình. Apple xử lý thanh toán và khoản hoàn tiền theo chính sách hoàn tiền của App Store.",
+        ]),
+        ("Sử dụng có trách nhiệm", [
+            "Chỉ quay ở những nơi được phép và tôn trọng đối tượng được quay: xin phép khi cần thiết và tuân thủ pháp luật địa phương về ghi hình ảnh và âm thanh. Không dùng ứng dụng để tạo hoặc phát tán nội dung bất hợp pháp. Bản ghi thuộc sở hữu của bạn và bạn chịu trách nhiệm về chúng.",
+        ]),
+        ("Điều khoản chuẩn và thay đổi", [
+            "Ứng dụng được phát hành qua App Store theo <a href=\"{eula}\">Thỏa thuận cấp phép sử dụng chuẩn (Standard EULA)</a> của Apple. Chúng tôi có thể cập nhật các điều khoản này cùng các phiên bản mới; ngày có hiệu lực ở trên sẽ thay đổi tương ứng.",
+        ]),
+    ],
+    "foot": {"privacy": "Chính sách quyền riêng tư", "support": "Hỗ trợ", "terms": "Điều khoản sử dụng", "home": "EchoLinkLab"},
+}
+
+CONTENT["terms"]["ms"] = {
+    "title": "DualView Camera — Terma Penggunaan",
+    "h1": "DualView Camera — Terma Penggunaan",
+    "meta": "Berkuat kuasa: 28 Disember 2026 · EchoLinkLab",
+    "sections": [
+        ("Lesen", [
+            "EchoLinkLab memberikan anda lesen peribadi, tidak eksklusif dan tidak boleh dipindahkan untuk menggunakan DualView Camera pada peranti Apple yang anda miliki atau kawal, seperti yang dibenarkan oleh Terma Perkhidmatan App Store Apple.",
+        ]),
+        ("Pembelian Pro", [
+            "Pro ialah pembelian sekali sahaja tanpa langganan dan tanpa pembaharuan automatik. Pro membuka keamatan kecantikan, gaya penapis, sentuhan setempat dan latar maya, serta membuang had rakaman dan tera air versi percuma. Perkongsian Keluarga disokong. Pembayaran diproses oleh Apple, dan bayaran balik dikendalikan oleh Apple di bawah polisi bayaran balik App Store.",
+        ]),
+        ("Penggunaan secara bertanggungjawab", [
+            "Rakam hanya di tempat yang dibenarkan dan hormati orang yang anda rakam: dapatkan persetujuan apabila diperlukan dan ikut undang-undang tempatan tentang rakaman imej dan audio. Jangan gunakan aplikasi ini untuk mencipta atau mengedarkan kandungan haram. Rakaman anda adalah milik anda dan anda bertanggungjawab terhadapnya.",
+        ]),
+        ("EULA standard dan perubahan", [
+            "Aplikasi diedarkan melalui App Store di bawah <a href=\"{eula}\">Perjanjian Lesen Pengguna Akhir Standard</a> Apple. Kami mungkin mengemas kini terma ini bersama versi baharu; tarikh kuat kuasa di atas berubah sewajarnya.",
+        ]),
+    ],
+    "foot": {"privacy": "Dasar Privasi", "support": "Sokongan", "terms": "Terma Penggunaan", "home": "EchoLinkLab"},
+}
+
 # --------------------------------------------------------------------------
 # Page rendering
 # --------------------------------------------------------------------------
@@ -1122,7 +1290,7 @@ INDEX = """<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <title>DualView Camera — Privacy, Support &amp; Terms</title>
-<meta name="description" content="DualView Camera privacy policy, support and terms of use in 11 languages, published by EchoLinkLab.">
+<meta name="description" content="DualView Camera privacy policy, support and terms of use in 13 languages, published by EchoLinkLab.">
 <link rel="canonical" href="%(pub)s/dualview/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>%(css)s</style>
